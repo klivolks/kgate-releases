@@ -4,7 +4,7 @@ Hash: SHA512
 Origin: Klivolks
 Label: kGate
 Codename: stable
-Date: Sun, 20 Dec 2026 22:31:37 UTC
+Date: Mon, 21 Dec 2026 09:14:18 UTC
 Architectures: amd64 arm64
 Components: main
 Description: kGate APT repository
@@ -31,17 +31,17 @@ SHA256:
  2606186b7aa3c4c782a73e205b8edf4d089427e18511c4a2fa87eae93bc2ebad 100 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEETTro9gkbf32aEjl4AgCQe4VbXYgFAmsoV0kACgkQAgCQe4Vb
-XYiNshAAr7vQWMgBh5b5D/NzSkH3dwsdQG2HsrRoZWK/jfOw2gd216KoJHgDrQ69
-P6UZ8qhOVBcrz+Arwi9v7mRZ0PGqT8svsUJIpp//XjDBTZVmFg4SpuYN78tlsltr
-lHYFjMh95sIdZEiODoAr16jGzYkb8BdYdLaQWrBjITMIPOijLq5CDDZN/bnZxn+i
-L4kh5F7B6AM2nvEyNdat2fqqw09CeaTiODMDeODa/5pMo6/lhuaAbUJu3percbw0
-9a4Snf+o++gGlFhFLglmf9FSzcVEcrQUQjhqMeAiOl9/hfzcHAecCdUjk/1F102q
-ABw4Ms82YauCND9gkZEampgb9UyCFqWZ7Ad+03ifSYtXrkWM8K1qojp1BU/VI6VS
-uEXaFG8zHKJcoohBUtfLnQ0Uhn0+UYQy6iYede9svQCH8ztvZ0VXbX86LVlaE4Yo
-/3JeB3tnBhoNelS7QdwlcMzqf9iXEWlbtFem0RbhdQhrHTdeHKG+sCuONW6AQZhp
-V35UPxGO4nKEgl5RQofIB3nSNWrQ2GimE8uYGQcSRm/YF8DasW3N8/+wNF8cpcM0
-9B6KcEuyRWEA34DscjqKkkTuWz88q6jCosP3U0iofqEl4mzOcPKBOmW1VoipM4SU
-tSZyNK8uB6uVI7rxkoxCFg9OjnEUQwKdKLrnUX5gnAMNf72uPaw=
-=gooV
+iQIzBAEBCgAdFiEETTro9gkbf32aEjl4AgCQe4VbXYgFAmso7eoACgkQAgCQe4Vb
+XYgQdA/9Ere2EoXJIdDcctT5YX6ym+5mrsLdGJU8txGYW/j2pkBRSFbN1BX79ypl
+OTi9w4N3cKPuwy8Au8HKITKpxa+9F04fZjHbqgWByRAWTz1AoGiJdBC6Yqw5TQHP
+onmKNIy6ma35pAolbCMQysm31AiidxySdZIgBnyaPyszDRpUDyl+isk5msYnbeUQ
+BAN7o9KdloNnI/eedczyQMGw9RwgfQHLujRMCR07seQE1EN2+DnGbelCggYlSop/
+WXSlSA+DVqLJ9ydrxpAd94Tfjfj02pBtH6CrLn6kKDO3GgBT3GS6XI9jeqRCLHsf
+/w0912rvhev5jP3DjGlqmh0Upp86DAG4S0Ch6kd2DXoDgAbXo2hh70vcnmDYJ/JB
+3wRDLZ26sUZzXbW5hDTWyfgbPL3+SeJUi3ZJc9T2hlNkSOQkeNAmUD9ZqsbK9IAg
+G2ukfL5itvKMvA/wyNaPlLnfAStMJdqX4b6cKkOLqoUNXCT65F3jmcRnNVkdFI6l
+i1uEMTV2HyAR3gDavUK2rwbrJILqP9V7NH8GwyCevE5QMltmRAvx2p7T/wcb31Nr
+LuyxSeLyUXcz4G1gWfB6HhXqpjz9OLmJX4ipLYLInpvmlfxwqAsEUDgRSpA+RIJ+
+ZTmxhKMH0RbltjGF8hihf//0BH+dc5CKyRkiYmKmqDAIO3FxWhY=
+=eb3T
 -----END PGP SIGNATURE-----
